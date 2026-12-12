@@ -163,7 +163,12 @@ async function gh(env, path, options = {}) {
   });
   if (!res.ok) {
     const text = await res.text();
-    const err = new HttpError(res.status === 404 ? 502 : res.status, `GitHub ${res.status}: ${text.slice(0, 300)}`);
+    // Never pass GitHub's 401 through: the admin page treats 401 as "log in again".
+    const authProblem = res.status === 401 || res.status === 403;
+    const message = authProblem
+      ? `GitHub hafnaði tókanum (GITHUB_TOKEN). Athugaðu að hann sé réttur, ekki útrunninn og hafi Contents: Read and write. (${res.status})`
+      : `GitHub ${res.status}: ${text.slice(0, 300)}`;
+    const err = new HttpError(authProblem || res.status === 404 ? 502 : res.status, message);
     err.githubStatus = res.status;
     throw err;
   }
