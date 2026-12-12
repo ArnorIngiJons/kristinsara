@@ -12,8 +12,8 @@
   --muted: #6d6d69;
   --line: #e2e2de;
 
-  --font: "Inter", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
-  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Consolas, monospace;
+  --font: "Montserrat", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: var(--font);
 
   --gutter: clamp(1.25rem, 4vw, 3.5rem);   /* page side padding */
   --gap: clamp(1rem, 2.2vw, 2rem);          /* grid gap */
@@ -145,7 +145,7 @@ code { font-size: 0.9em; background: var(--bg-soft); padding: 0.1em 0.35em; bord
    further down. */
 .logo {
   display: inline-flex; align-items: flex-start;
-  font-family: "Times New Roman", Times, "Liberation Serif", Georgia, serif;
+  font-family: var(--font);
   font-size: 2rem; font-weight: 400; letter-spacing: 0.02em; line-height: 1;
   color: var(--text);
   transition: color var(--header-fade) ease;
