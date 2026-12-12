@@ -39,6 +39,10 @@ const DEFAULT_ORDER = 1000;
 const UPLOAD_EXT = /\.(jpe?g|png|webp|gif|pdf|json)$/i;
 const MAX_BLOB_BYTES = 40 * 1024 * 1024; // base64 text, ~30 MB file
 
+/** Secrets pasted into the dashboard may pick up spaces or line breaks; none of ours contain any. */
+const clean = (value) => String(value || '').replace(/\s+/g, '');
+const sessionKey = (env) => clean(env.SESSION_SECRET) + clean(env.ADMIN_PASSWORD_HASH);
+
 class HttpError extends Error {
   constructor(status, message, details) { super(message); this.status = status; this.details = details; }
 }
@@ -119,10 +123,10 @@ async function hmac(secret, text) {
 
 async function login(request, env) {
   const { email, password } = await readJson(request);
-  const [scheme, iterations, salt, hash] = String(env.ADMIN_PASSWORD_HASH || '').split('$');
-  if (scheme !== 'pbkdf2' || !env.ADMIN_EMAIL || !env.SESSION_SECRET) throw new HttpError(500, 'Admin login is not configured');
+  const [scheme, iterations, salt, hash] = clean(env.ADMIN_PASSWORD_HASH).split('$');
+  if (scheme !== 'pbkdf2' || !clean(env.ADMIN_EMAIL) || !clean(env.SESSION_SECRET)) throw new HttpError(500, 'Admin login is not configured');
 
-  const emailOk = safeEqual(String(email || '').trim().toLowerCase(), env.ADMIN_EMAIL.trim().toLowerCase());
+  const emailOk = safeEqual(String(email || '').trim().toLowerCase(), clean(env.ADMIN_EMAIL).toLowerCase());
   const passOk = safeEqual(await pbkdf2(String(password || ''), fromB64(salt), Number(iterations)), hash);
   if (!emailOk || !passOk) {
     await new Promise((r) => setTimeout(r, 800)); // slow down guessing
@@ -130,15 +134,15 @@ async function login(request, env) {
   }
   const expires = Math.floor(Date.now() / 1000) + SESSION_SECONDS;
   const payload = `${expires}`;
-  return { token: `${payload}.${await hmac(env.SESSION_SECRET + env.ADMIN_PASSWORD_HASH, payload)}`, expires };
+  return { token: `${payload}.${await hmac(sessionKey(env), payload)}`, expires };
 }
 
 async function requireSession(request, env) {
   const token = (request.headers.get('Authorization') || '').replace(/^Bearer\s+/i, '');
   const [payload, sig] = token.split('.');
   // Signing with the password hash too means changing the password logs every session out.
-  const ok = payload && sig && env.SESSION_SECRET
-    && safeEqual(sig, await hmac(env.SESSION_SECRET + env.ADMIN_PASSWORD_HASH, payload))
+  const ok = payload && sig && clean(env.SESSION_SECRET)
+    && safeEqual(sig, await hmac(sessionKey(env), payload))
     && Number(payload) > Date.now() / 1000;
   if (!ok) throw new HttpError(401, 'Innskráning er útrunnin. Skráðu þig inn aftur.');
 }
@@ -149,7 +153,7 @@ async function gh(env, path, options = {}) {
   const res = await fetch(`https://api.github.com/repos/${env.GITHUB_REPO}${path}`, {
     ...options,
     headers: {
-      Authorization: `Bearer ${env.GITHUB_TOKEN}`,
+      Authorization: `Bearer ${clean(env.GITHUB_TOKEN)}`,
       Accept: 'application/vnd.github+json',
       'X-GitHub-Api-Version': '2022-11-28',
       'User-Agent': 'portfolio-admin-worker',
