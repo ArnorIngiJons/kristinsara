@@ -290,7 +290,7 @@ function renderFields(container, fields, data = {}) {
     }
 
     if (f.type === 'check') {
-      const el = h(`<label class="check ${cls}"><input type="checkbox"> ${label}</label>`);
+      const el = h(`<label class="check ${cls}"><input type="checkbox"> <span>${label}</span></label>`);
       el.querySelector('input').checked = !!value;
       wrap.append(el);
       readers.push((out) => { out[f.key] = el.querySelector('input').checked; });
@@ -307,7 +307,7 @@ function renderFields(container, fields, data = {}) {
     const control = multi
       ? `<textarea rows="${f.type === 'paragraphs' ? 6 : 3}"></textarea>`
       : `<input type="${inputType}"${f.type === 'number' ? ' step="any" min="0"' : ''}${f.list ? ` list="${f.list}"` : ''}>`;
-    const el = h(`<label class="${cls}">${label}${control}${hint}</label>`);
+    const el = h(`<label class="${cls}"><span>${label}</span>${control}${hint}</label>`);
     const input = el.querySelector('input,textarea');
     input.value = text;
     if (f.placeholder) input.placeholder = f.placeholder;
