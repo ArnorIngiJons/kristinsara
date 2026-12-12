@@ -108,3 +108,32 @@ Folder names (slugs) may only use `a-z`, `0-9` and `-` (no Icelandic letters), s
 - Colors, spacing and type sizes are CSS custom properties at the top of `style.css`.
 - The type uses the system font stack. To use a web font, add it in the HTML `<head>` and put it first in `--font`.
 - Breakpoints are 760 px (mobile → desktop) and 900 px (two-column project and CV layout).
+
+## Admin page (kristinsara.com/admin/)
+
+A small editing UI for projects (add, edit, delete, reorder, upload images and PDFs),
+the home page texts/contact details (`site.json`) and the CV (`cv.json`).
+
+- `docs/admin/` is the page itself (static, `noindex`).
+- `worker/worker.js` is a Cloudflare Worker that checks the login and commits the
+  changes to this repository through the GitHub API. It rebuilds
+  `projects/index.json` with the same rules as `tools/portfolio.py build` and refuses
+  invalid projects. GitHub Pages then republishes the site (about a minute).
+- Images are shrunk in the browser to 2400 px on the long side before upload.
+- Name and logo are not editable there, because they are also in the static header of the four HTML files.
+
+### Setting up the Worker (Cloudflare dashboard, no local tools needed)
+
+1. Workers & Pages → Create → Worker ("Start with Hello World"), name it e.g. `kristinsara-admin`, Deploy.
+2. Edit code → replace everything with `worker/worker.js` → Deploy.
+3. Settings → Variables and Secrets:
+   - Text variables: `GITHUB_REPO` = `ArnorIngiJons/kristinsara`, `GITHUB_BRANCH` = `main`, `ALLOWED_ORIGIN` = `https://kristinsara.com`
+   - Secrets: run `python tools/admin_secrets.py` and paste `ADMIN_EMAIL`, `ADMIN_PASSWORD_HASH`, `SESSION_SECRET`.
+   - Secret `GITHUB_TOKEN`: a fine-grained personal access token (GitHub → Settings → Developer settings),
+     repository access *only* this repository, permission *Contents: Read and write*. Renew it before it expires.
+4. Settings → Domains & Routes → Add → Custom domain → `api.kristinsara.com`.
+   (The admin page calls `https://api.kristinsara.com`; change `API` at the top of `docs/admin/admin.js` if you use another address.)
+
+To change the password, run `tools/admin_secrets.py` again and replace `ADMIN_PASSWORD_HASH`
+(and `SESSION_SECRET`); this logs out every open session.
+To update the Worker after changing `worker/worker.js`, paste it into Edit code again.
