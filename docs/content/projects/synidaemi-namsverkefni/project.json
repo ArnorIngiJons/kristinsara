@@ -1,0 +1,37 @@
+{
+  "published": true,
+  "featured": false,
+  "order": 4,
+  "title": "Sýnidæmi: Námsverkefni",
+  "year": 2022,
+  "location": "Staðsetning",
+  "category": "Námsverkefni",
+  "status": "Námsverkefni",
+  "context": "Lokaverkefni í landslagsarkitektúr",
+  "summary": "Sýnidæmi um námsverkefni: útivistarsvæði við strönd með afstöðumynd og sniðum.",
+  "description": "Lýsing á verkefninu og helstu niðurstöðum.",
+  "role": "Höfundur",
+  "software": [
+    "QGIS",
+    "Rhino",
+    "Adobe InDesign"
+  ],
+  "cover": "renders/forsida.svg",
+  "drawings": [
+    {
+      "file": "teikningar/afstodumynd.svg",
+      "type": "Afstöðumynd",
+      "scale": "1:1000",
+      "caption": "Afstöðumynd"
+    },
+    {
+      "file": "teikningar/snid.svg",
+      "type": "Snið",
+      "scale": "1:200",
+      "caption": "Snið um strandsvæði"
+    }
+  ],
+  "renders": [],
+  "photos": [],
+  "documents": []
+}

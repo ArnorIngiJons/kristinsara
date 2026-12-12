@@ -1,0 +1,21 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='1200' viewBox='0 0 1600 1200'>
+<defs><linearGradient id='s' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#cfdde3'/><stop offset='1' stop-color='#f6f5f1'/></linearGradient></defs>
+<rect width='1600' height='1200' fill='url(#s)'/>
+<path d='M0 640 Q 300 560 620 620 T 1600 590 V 1200 H 0 Z' fill='#c3cfae'/>
+<path d='M0 760 Q 500 700 900 740 T 1600 720 V 1200 H 0 Z' fill='#a9bd8f'/>
+<path d='M640 1200 C 760 1000 820 860 900 745 L 960 745 C 940 880 980 1020 1120 1200 Z' fill='#e2dccb'/>
+<rect x='1194' y='651' width='10' height='55' fill='#6b5a46'/><circle cx='1199' cy='638' r='61' fill='#5d7a4c'/>
+<rect x='1407' y='658' width='6' height='33' fill='#6b5a46'/><circle cx='1410' cy='650' r='36' fill='#86a06c'/>
+<rect x='1129' y='707' width='16' height='89' fill='#6b5a46'/><circle cx='1137' cy='687' r='99' fill='#86a06c'/>
+<rect x='390' y='708' width='8' height='46' fill='#6b5a46'/><circle cx='394' cy='697' r='52' fill='#4f6b43'/>
+<rect x='735' y='722' width='6' height='36' fill='#6b5a46'/><circle cx='739' cy='715' r='39' fill='#4f6b43'/>
+<rect x='217' y='733' width='14' height='79' fill='#6b5a46'/><circle cx='224' cy='716' r='87' fill='#6f8a5b'/>
+<rect x='366' y='756' width='7' height='38' fill='#6b5a46'/><circle cx='369' cy='747' r='42' fill='#4f6b43'/>
+<rect x='371' y='759' width='12' height='67' fill='#6b5a46'/><circle cx='377' cy='745' r='75' fill='#5d7a4c'/>
+<rect x='422' y='774' width='12' height='65' fill='#6b5a46'/><circle cx='428' cy='759' r='73' fill='#4f6b43'/>
+<rect x='1306' y='789' width='14' height='79' fill='#6b5a46'/><circle cx='1313' cy='771' r='88' fill='#4f6b43'/>
+<rect x='77' y='859' width='13' height='72' fill='#6b5a46'/><circle cx='83' cy='843' r='79' fill='#5d7a4c'/>
+<rect x='236' y='862' width='17' height='95' fill='#6b5a46'/><circle cx='244' cy='841' r='106' fill='#86a06c'/>
+<rect x='1115' y='884' width='13' height='73' fill='#6b5a46'/><circle cx='1121' cy='868' r='81' fill='#86a06c'/>
+<rect x='313' y='898' width='19' height='107' fill='#6b5a46'/><circle cx='323' cy='874' r='118' fill='#6f8a5b'/>
+<text x='48' y='1152' font-family='Segoe UI, Arial, sans-serif' font-size='26' fill='#3b3b3b' opacity='.6'>STAÐGENGILL · FORSÍÐUMYND</text></svg>

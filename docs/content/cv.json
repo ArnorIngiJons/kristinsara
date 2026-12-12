@@ -1,0 +1,53 @@
+{
+  "profile": "Stutt samantekt um þig sem fagmann (3–5 setningar). Sýnidæmi: Landslagsarkitekt með reynslu af hönnun almenningsrýma, garða og útivistarsvæða, gerð deiliskipulags og yfirborðs- og gróðuruppdrátta.",
+  "experience": [
+    {
+      "period": "2024 – nú",
+      "title": "Landslagsarkitekt",
+      "organization": "Nafn stofu",
+      "location": "Reykjavík",
+      "description": "Stutt lýsing á starfinu.",
+      "highlights": [
+        "Helsta verkefni eða ábyrgð",
+        "Annað dæmi um verkefni eða árangur"
+      ]
+    },
+    {
+      "period": "2022 – 2023",
+      "title": "Starfsnám",
+      "organization": "Nafn stofu",
+      "location": "Reykjavík",
+      "description": "Stutt lýsing á starfinu."
+    }
+  ],
+  "education": [
+    {
+      "period": "2020 – 2022",
+      "title": "MSc í landslagsarkitektúr",
+      "institution": "Nafn skóla",
+      "description": "Lokaverkefni: heiti lokaverkefnis."
+    },
+    {
+      "period": "2017 – 2020",
+      "title": "BSc í umhverfisskipulagi",
+      "institution": "Nafn skóla"
+    }
+  ],
+  "certifications": [
+    {
+      "year": "2024",
+      "title": "Heiti námskeiðs eða réttinda",
+      "issuer": "Útgefandi"
+    }
+  ],
+  "skills": [
+    { "group": "Hönnun og teikning", "items": ["AutoCAD", "Rhino", "SketchUp", "QGIS"] },
+    { "group": "Framsetning", "items": ["Lumion", "Adobe Illustrator", "Adobe Photoshop", "Adobe InDesign"] },
+    { "group": "Fagþekking", "items": ["Deiliskipulag", "Gróðurval", "Blágrænar ofanvatnslausnir", "Algild hönnun"] }
+  ],
+  "languages": [
+    { "language": "Íslenska", "level": "Móðurmál" },
+    { "language": "Enska", "level": "Mjög góð" }
+  ],
+  "references": "Veittir sé þess óskað."
+}

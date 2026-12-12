@@ -1,0 +1,29 @@
+{
+  "published": false,
+  "featured": false,
+  "title": "Heiti verkefnis",
+  "year": 2025,
+  "location": "Staðsetning",
+  "category": "Íbúðarhúsnæði",
+  "status": "Lokið",
+  "client": "",
+  "area_m2": null,
+  "context": "",
+  "summary": "Ein til tvær setningar sem lýsa verkefninu.",
+  "description": [
+    "Fyrsta efnisgrein um verkefnið.",
+    "Önnur efnisgrein."
+  ],
+  "role": "",
+  "responsibilities": [],
+  "technical": [
+    { "title": "Heiti lausnar", "text": "Stutt lýsing á tæknilegri lausn." }
+  ],
+  "software": [],
+  "collaborators": [],
+  "cover": "",
+  "drawings": [],
+  "renders": [],
+  "photos": [],
+  "documents": []
+}

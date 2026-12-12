@@ -1,0 +1,39 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1414' height='1000' viewBox='0 0 1414 1000'>
+<rect width='1414' height='1000' fill='#fff'/>
+<rect x='30' y='30' width='1354' height='940' fill='none' stroke='#151515' stroke-width='2'/>
+<path d='M120 700 C 300 520 520 760 760 560 S 1100 380 1300 470' fill='none' stroke='#151515' stroke-width='22' stroke-linecap='round' opacity='.15'/>
+<path d='M120 700 C 300 520 520 760 760 560 S 1100 380 1300 470' fill='none' stroke='#151515' stroke-width='1.5'/>
+<ellipse cx='560' cy='330' rx='230' ry='130' fill='#e6efe0' stroke='#151515' stroke-width='1.2'/>
+<path d='M900 640 q 80 -60 180 -10 q 60 40 20 110 q -90 60 -190 10 z' fill='#dce9f0' stroke='#151515' stroke-width='1.2'/>
+<circle cx='758' cy='288' r='15' fill='none' stroke='#151515' stroke-width='1'/><circle cx='758' cy='288' r='2' fill='#151515'/>
+<circle cx='901' cy='231' r='19' fill='none' stroke='#151515' stroke-width='1'/><circle cx='901' cy='231' r='2' fill='#151515'/>
+<circle cx='583' cy='542' r='34' fill='none' stroke='#151515' stroke-width='1'/><circle cx='583' cy='542' r='2' fill='#151515'/>
+<circle cx='662' cy='795' r='34' fill='none' stroke='#151515' stroke-width='1'/><circle cx='662' cy='795' r='2' fill='#151515'/>
+<circle cx='391' cy='132' r='17' fill='none' stroke='#151515' stroke-width='1'/><circle cx='391' cy='132' r='2' fill='#151515'/>
+<circle cx='1134' cy='512' r='32' fill='none' stroke='#151515' stroke-width='1'/><circle cx='1134' cy='512' r='2' fill='#151515'/>
+<circle cx='1295' cy='551' r='25' fill='none' stroke='#151515' stroke-width='1'/><circle cx='1295' cy='551' r='2' fill='#151515'/>
+<circle cx='174' cy='97' r='30' fill='none' stroke='#151515' stroke-width='1'/><circle cx='174' cy='97' r='2' fill='#151515'/>
+<circle cx='923' cy='629' r='25' fill='none' stroke='#151515' stroke-width='1'/><circle cx='923' cy='629' r='2' fill='#151515'/>
+<circle cx='926' cy='540' r='32' fill='none' stroke='#151515' stroke-width='1'/><circle cx='926' cy='540' r='2' fill='#151515'/>
+<circle cx='229' cy='436' r='20' fill='none' stroke='#151515' stroke-width='1'/><circle cx='229' cy='436' r='2' fill='#151515'/>
+<circle cx='1118' cy='711' r='19' fill='none' stroke='#151515' stroke-width='1'/><circle cx='1118' cy='711' r='2' fill='#151515'/>
+<circle cx='190' cy='255' r='20' fill='none' stroke='#151515' stroke-width='1'/><circle cx='190' cy='255' r='2' fill='#151515'/>
+<circle cx='1044' cy='375' r='29' fill='none' stroke='#151515' stroke-width='1'/><circle cx='1044' cy='375' r='2' fill='#151515'/>
+<circle cx='463' cy='457' r='18' fill='none' stroke='#151515' stroke-width='1'/><circle cx='463' cy='457' r='2' fill='#151515'/>
+<circle cx='890' cy='449' r='31' fill='none' stroke='#151515' stroke-width='1'/><circle cx='890' cy='449' r='2' fill='#151515'/>
+<circle cx='1266' cy='454' r='15' fill='none' stroke='#151515' stroke-width='1'/><circle cx='1266' cy='454' r='2' fill='#151515'/>
+<circle cx='1252' cy='760' r='23' fill='none' stroke='#151515' stroke-width='1'/><circle cx='1252' cy='760' r='2' fill='#151515'/>
+<circle cx='692' cy='751' r='19' fill='none' stroke='#151515' stroke-width='1'/><circle cx='692' cy='751' r='2' fill='#151515'/>
+<circle cx='407' cy='581' r='27' fill='none' stroke='#151515' stroke-width='1'/><circle cx='407' cy='581' r='2' fill='#151515'/>
+<circle cx='941' cy='676' r='24' fill='none' stroke='#151515' stroke-width='1'/><circle cx='941' cy='676' r='2' fill='#151515'/>
+<circle cx='611' cy='242' r='18' fill='none' stroke='#151515' stroke-width='1'/><circle cx='611' cy='242' r='2' fill='#151515'/>
+<circle cx='549' cy='391' r='29' fill='none' stroke='#151515' stroke-width='1'/><circle cx='549' cy='391' r='2' fill='#151515'/>
+<circle cx='859' cy='448' r='22' fill='none' stroke='#151515' stroke-width='1'/><circle cx='859' cy='448' r='2' fill='#151515'/>
+<circle cx='866' cy='355' r='30' fill='none' stroke='#151515' stroke-width='1'/><circle cx='866' cy='355' r='2' fill='#151515'/>
+<circle cx='888' cy='580' r='21' fill='none' stroke='#151515' stroke-width='1'/><circle cx='888' cy='580' r='2' fill='#151515'/>
+<g transform='translate(1290 120)'><circle r='34' fill='none' stroke='#151515'/><path d='M0 -30 L 9 8 L 0 2 L -9 8 Z' fill='#151515'/><text y='-42' text-anchor='middle' font-family='Segoe UI, Arial, sans-serif' font-size='18'>N</text></g>
+<rect x='984' y='830' width='400' height='140' fill='none' stroke='#151515' stroke-width='1.5'/>
+<line x1='984' y1='890' x2='1384' y2='890' stroke='#151515'/>
+<text x='1004' y='872' font-family='Segoe UI, Arial, sans-serif' font-size='26' fill='#151515'>Gróðuruppdráttur</text>
+<text x='1004' y='930' font-family='Segoe UI, Arial, sans-serif' font-size='18' fill='#555'>Mkv. 1:100 · Staðgengill</text>
+</svg>

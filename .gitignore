@@ -1,0 +1,7 @@
+# Raw input material (may contain unpublished or confidential files)
+gogn/
+
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

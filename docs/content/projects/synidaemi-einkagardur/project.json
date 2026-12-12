@@ -1,0 +1,31 @@
+{
+  "published": true,
+  "featured": true,
+  "order": 3,
+  "title": "Sýnidæmi: Einkagarður",
+  "year": 2023,
+  "location": "Staðsetning",
+  "category": "Einkagarðar",
+  "status": "Lokið",
+  "client": "Einkaaðili",
+  "area_m2": 650,
+  "summary": "Sýnidæmi um garð við einbýlishús með skjólmyndun og fjölbreyttum gróðri.",
+  "description": "Lýsing á verkefninu og óskum verkkaupa.",
+  "role": "Hönnun",
+  "software": [
+    "AutoCAD",
+    "Adobe Illustrator"
+  ],
+  "cover": "renders/forsida.svg",
+  "drawings": [
+    {
+      "file": "teikningar/grodururdrattur.svg",
+      "type": "Gróðuruppdráttur",
+      "scale": "1:100",
+      "caption": "Gróðuruppdráttur"
+    }
+  ],
+  "renders": [],
+  "photos": [],
+  "documents": []
+}

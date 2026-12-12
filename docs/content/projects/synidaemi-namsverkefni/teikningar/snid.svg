@@ -1,0 +1,16 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1414' height='1000' viewBox='0 0 1414 1000'>
+<rect width='1414' height='1000' fill='#fff'/>
+<rect x='30' y='30' width='1354' height='940' fill='none' stroke='#151515' stroke-width='2'/>
+<path d='M80 700 L 380 690 Q 600 640 760 700 L 1000 720 Q 1150 660 1330 650' fill='none' stroke='#151515' stroke-width='2.5'/>
+<path d='M80 700 L 380 690 Q 600 640 760 700 L 1000 720 Q 1150 660 1330 650 V 780 H 80 Z' fill='#151515' opacity='.06'/>
+<line x1='220' y1='690' x2='220' y2='587' stroke='#151515' stroke-width='1.5'/><ellipse cx='220' cy='565' rx='73' ry='59' fill='none' stroke='#151515' stroke-width='1.2'/>
+<line x1='470' y1='690' x2='470' y2='595' stroke='#151515' stroke-width='1.5'/><ellipse cx='470' cy='574' rx='68' ry='54' fill='none' stroke='#151515' stroke-width='1.2'/>
+<line x1='640' y1='690' x2='640' y2='598' stroke='#151515' stroke-width='1.5'/><ellipse cx='640' cy='578' rx='66' ry='53' fill='none' stroke='#151515' stroke-width='1.2'/>
+<line x1='1120' y1='665' x2='1120' y2='536' stroke='#151515' stroke-width='1.5'/><ellipse cx='1120' cy='509' rx='92' ry='74' fill='none' stroke='#151515' stroke-width='1.2'/>
+<line x1='1250' y1='665' x2='1250' y2='553' stroke='#151515' stroke-width='1.5'/><ellipse cx='1250' cy='529' rx='80' ry='64' fill='none' stroke='#151515' stroke-width='1.2'/>
+<g stroke='#151515' stroke-width='1.2'><line x1='840' y1='710' x2='840' y2='600'/><circle cx='840' cy='588' r='12' fill='none'/><line x1='840' y1='640' x2='822' y2='675'/><line x1='840' y1='640' x2='858' y2='675'/><line x1='840' y1='710' x2='826' y2='750'/><line x1='840' y1='710' x2='854' y2='750'/></g>
+<rect x='984' y='830' width='400' height='140' fill='none' stroke='#151515' stroke-width='1.5'/>
+<line x1='984' y1='890' x2='1384' y2='890' stroke='#151515'/>
+<text x='1004' y='872' font-family='Segoe UI, Arial, sans-serif' font-size='26' fill='#151515'>Snið um strandsvæði</text>
+<text x='1004' y='930' font-family='Segoe UI, Arial, sans-serif' font-size='18' fill='#555'>Mkv. 1:200 · Staðgengill</text>
+</svg>

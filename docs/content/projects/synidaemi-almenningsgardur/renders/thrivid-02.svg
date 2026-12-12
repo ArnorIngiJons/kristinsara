@@ -1,0 +1,19 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='1200' viewBox='0 0 1600 1200'>
+<defs><linearGradient id='s' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#cfdde3'/><stop offset='1' stop-color='#f6f5f1'/></linearGradient></defs>
+<rect width='1600' height='1200' fill='url(#s)'/>
+<path d='M0 640 Q 300 560 620 620 T 1600 590 V 1200 H 0 Z' fill='#c3cfae'/>
+<path d='M0 760 Q 500 700 900 740 T 1600 720 V 1200 H 0 Z' fill='#a9bd8f'/>
+<path d='M640 1200 C 760 1000 820 860 900 745 L 960 745 C 940 880 980 1020 1120 1200 Z' fill='#e2dccb'/>
+<rect x='252' y='653' width='9' height='51' fill='#6b5a46'/><circle cx='257' cy='641' r='57' fill='#86a06c'/>
+<rect x='1096' y='663' width='7' height='41' fill='#6b5a46'/><circle cx='1099' cy='654' r='45' fill='#86a06c'/>
+<rect x='1410' y='665' width='14' height='77' fill='#6b5a46'/><circle cx='1417' cy='648' r='85' fill='#86a06c'/>
+<rect x='1274' y='750' width='11' height='62' fill='#6b5a46'/><circle cx='1280' cy='736' r='68' fill='#4f6b43'/>
+<rect x='207' y='756' width='8' height='44' fill='#6b5a46'/><circle cx='211' cy='746' r='49' fill='#86a06c'/>
+<rect x='257' y='760' width='8' height='46' fill='#6b5a46'/><circle cx='261' cy='750' r='51' fill='#6f8a5b'/>
+<rect x='511' y='805' width='9' height='49' fill='#6b5a46'/><circle cx='515' cy='794' r='55' fill='#86a06c'/>
+<rect x='148' y='822' width='11' height='62' fill='#6b5a46'/><circle cx='153' cy='808' r='69' fill='#5d7a4c'/>
+<rect x='77' y='832' width='19' height='106' fill='#6b5a46'/><circle cx='86' cy='808' r='118' fill='#86a06c'/>
+<rect x='449' y='853' width='16' height='89' fill='#6b5a46'/><circle cx='457' cy='833' r='99' fill='#86a06c'/>
+<rect x='125' y='879' width='14' height='79' fill='#6b5a46'/><circle cx='132' cy='861' r='87' fill='#86a06c'/>
+<rect x='168' y='897' width='20' height='113' fill='#6b5a46'/><circle cx='178' cy='872' r='125' fill='#5d7a4c'/>
+<text x='48' y='1152' font-family='Segoe UI, Arial, sans-serif' font-size='26' fill='#3b3b3b' opacity='.6'>STAÐGENGILL · ÞRÍVÍDDARMYND</text></svg>

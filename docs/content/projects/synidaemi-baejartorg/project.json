@@ -1,0 +1,44 @@
+{
+  "published": true,
+  "featured": true,
+  "order": 2,
+  "title": "Sýnidæmi: Bæjartorg",
+  "year": 2024,
+  "location": "Staðsetning",
+  "category": "Borgarrými",
+  "status": "Í framkvæmd",
+  "client": "Sveitarfélag",
+  "area_m2": 3200,
+  "context": "Samkeppnistillaga",
+  "summary": "Sýnidæmi um borgarrými með yfirborðsefnum, setsvæðum og gróðri.",
+  "description": "Lýsing á verkefninu, markmiðum og helstu lausnum.",
+  "role": "Hönnun og framsetning",
+  "responsibilities": [
+    "Rýmisgreining",
+    "Yfirborðsuppdráttur",
+    "Þrívíddarmyndir"
+  ],
+  "software": [
+    "AutoCAD",
+    "SketchUp",
+    "Lumion",
+    "Adobe Photoshop"
+  ],
+  "cover": "renders/forsida.svg",
+  "drawings": [
+    {
+      "file": "teikningar/yfirbordsuppdrattur.svg",
+      "type": "Yfirborðsuppdráttur",
+      "scale": "1:200",
+      "caption": "Yfirborðsuppdráttur"
+    }
+  ],
+  "renders": [
+    {
+      "file": "renders/thrivid-01.svg",
+      "caption": "Þrívíddarmynd"
+    }
+  ],
+  "photos": [],
+  "documents": []
+}

@@ -1,0 +1,16 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='1200' viewBox='0 0 1600 1200'>
+<defs><linearGradient id='s' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#cfdde3'/><stop offset='1' stop-color='#f6f5f1'/></linearGradient></defs>
+<rect width='1600' height='1200' fill='url(#s)'/>
+<path d='M0 640 Q 300 560 620 620 T 1600 590 V 1200 H 0 Z' fill='#c3cfae'/>
+<path d='M0 760 Q 500 700 900 740 T 1600 720 V 1200 H 0 Z' fill='#a9bd8f'/>
+<path d='M640 1200 C 760 1000 820 860 900 745 L 960 745 C 940 880 980 1020 1120 1200 Z' fill='#e2dccb'/>
+<rect x='473' y='668' width='13' height='74' fill='#6b5a46'/><circle cx='479' cy='651' r='82' fill='#6f8a5b'/>
+<rect x='1241' y='674' width='9' height='49' fill='#6b5a46'/><circle cx='1245' cy='663' r='54' fill='#6f8a5b'/>
+<rect x='326' y='710' width='6' height='35' fill='#6b5a46'/><circle cx='329' cy='703' r='39' fill='#5d7a4c'/>
+<rect x='1112' y='729' width='9' height='48' fill='#6b5a46'/><circle cx='1116' cy='718' r='54' fill='#5d7a4c'/>
+<rect x='314' y='778' width='14' height='77' fill='#6b5a46'/><circle cx='321' cy='761' r='86' fill='#6f8a5b'/>
+<rect x='59' y='782' width='7' height='41' fill='#6b5a46'/><circle cx='63' cy='773' r='45' fill='#4f6b43'/>
+<rect x='170' y='852' width='16' height='89' fill='#6b5a46'/><circle cx='178' cy='833' r='99' fill='#4f6b43'/>
+<rect x='94' y='896' width='20' height='114' fill='#6b5a46'/><circle cx='104' cy='870' r='127' fill='#4f6b43'/>
+<rect x='1547' y='899' width='19' height='105' fill='#6b5a46'/><circle cx='1556' cy='876' r='117' fill='#4f6b43'/>
+<text x='48' y='1152' font-family='Segoe UI, Arial, sans-serif' font-size='26' fill='#3b3b3b' opacity='.6'>STAÐGENGILL · ÞRÍVÍDDARMYND</text></svg>

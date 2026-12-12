@@ -1,0 +1,6 @@
+# Keep line endings consistent; never convert binary files
+* text=auto
+*.pdf binary
+*.jpg binary
+*.jpeg binary
+*.png binary
