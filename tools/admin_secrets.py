@@ -15,6 +15,7 @@ import base64
 import getpass
 import hashlib
 import secrets
+import subprocess
 import sys
 
 ITERATIONS = 20_000
@@ -40,6 +41,14 @@ def main() -> int:
     print(f"ADMIN_EMAIL          {email}")
     print(f"ADMIN_PASSWORD_HASH  {password_hash}")
     print(f"SESSION_SECRET       {secrets.token_urlsafe(32)}")
+
+    # Copying a long line out of a narrow terminal easily adds line breaks, so
+    # put the hash on the clipboard as well (Windows `clip`).
+    try:
+        subprocess.run(["clip"], input=password_hash.encode("ascii"), check=True)
+        print("\nADMIN_PASSWORD_HASH er líka komið á klippiborðið: límdu það beint inn (Ctrl+V).")
+    except (OSError, subprocess.CalledProcessError):
+        pass
     return 0
 
 
