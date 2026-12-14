@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-14",
   "projects": [
     {
       "slug": "synidaemi-almenningsgardur",
-      "title": "Sýnidæmi: Almenningsgarður",
+      "title": "Káratorg",
       "year": 2025,
-      "location": "Staðsetning",
+      "location": "Káratorg",
       "category": "Almenningsrými",
       "status": "Lokið",
-      "summary": "Sýnidæmi sem sýnir hvernig verkefni birtist. Skiptu því út fyrir raunverulegt verkefni.",
-      "cover": "renders/forsida.svg",
+      "summary": "Endurhönnun á Káratorgi sem staðsett er á horni Kárastígs og Frakkastígs. Hugað var sérstaklega að aðgengi fyrir alla og að svæðið væri opið til að auka líf.",
+      "cover": "renders/thrivid-01.svg",
       "featured": true,
       "software": [
         "AutoCAD",

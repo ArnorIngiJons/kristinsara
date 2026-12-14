@@ -2,24 +2,57 @@
   "published": true,
   "featured": true,
   "order": 1,
-  "title": "Sýnidæmi: Almenningsgarður",
+  "cover": "renders/thrivid-01.svg",
+  "drawings": [
+    {
+      "file": "teikningar/afstodumynd.svg",
+      "caption": "Afstöðumynd",
+      "type": "Afstöðumynd",
+      "scale": "1:500"
+    },
+    {
+      "file": "teikningar/snid-a-a.svg",
+      "caption": "Snið A-A",
+      "type": "Snið",
+      "scale": "1:100"
+    }
+  ],
+  "renders": [
+    {
+      "file": "renders/thrivid-01.svg",
+      "caption": "Þrívíddarmynd 1"
+    },
+    {
+      "file": "renders/thrivid-02.svg",
+      "caption": "Þrívíddarmynd 2"
+    }
+  ],
+  "photos": [],
+  "documents": [],
+  "title": "Káratorg",
+  "summary": "Endurhönnun á Káratorgi sem staðsett er á horni Kárastígs og Frakkastígs. Hugað var sérstaklega að aðgengi fyrir alla og að svæðið væri opið til að auka líf.",
   "year": 2025,
-  "location": "Staðsetning",
+  "location": "Káratorg",
   "category": "Almenningsrými",
   "status": "Lokið",
   "client": "Sveitarfélag",
   "area_m2": 12500,
   "context": "Starf hjá landslagsarkitektastofu",
-  "summary": "Sýnidæmi sem sýnir hvernig verkefni birtist. Skiptu því út fyrir raunverulegt verkefni.",
+  "role": "Hönnun og gerð uppdrátta",
   "description": [
     "Hér kemur lýsing á verkefninu: forsendur, staðhættir, hugmyndin að baki hönnuninni og hvernig hún þróaðist.",
     "Önnur efnisgrein getur fjallað um gróðurval, efnisval, ofanvatnslausnir, aðgengi eða annað sem einkennir verkefnið."
   ],
-  "role": "Hönnun og gerð uppdrátta",
   "responsibilities": [
     "Frumhugmynd og skissur",
     "Yfirborðs- og gróðuruppdrættir",
     "Samráð við íbúa og verkkaupa"
+  ],
+  "software": [
+    "AutoCAD",
+    "Rhino",
+    "Lumion",
+    "Adobe Illustrator"
   ],
   "technical": [
     {
@@ -35,43 +68,10 @@
       "text": "Stígar og dvalarsvæði hönnuð þannig að öll geti notið garðsins."
     }
   ],
-  "software": [
-    "AutoCAD",
-    "Rhino",
-    "Lumion",
-    "Adobe Illustrator"
-  ],
   "collaborators": [
     {
       "name": "Nafn verkfræðistofu",
       "role": "Lagnir og ofanvatn"
     }
-  ],
-  "cover": "renders/forsida.svg",
-  "drawings": [
-    {
-      "file": "teikningar/afstodumynd.svg",
-      "type": "Afstöðumynd",
-      "scale": "1:500",
-      "caption": "Afstöðumynd"
-    },
-    {
-      "file": "teikningar/snid-a-a.svg",
-      "type": "Snið",
-      "scale": "1:100",
-      "caption": "Snið A-A"
-    }
-  ],
-  "renders": [
-    {
-      "file": "renders/thrivid-01.svg",
-      "caption": "Þrívíddarmynd 1"
-    },
-    {
-      "file": "renders/thrivid-02.svg",
-      "caption": "Þrívíddarmynd 2"
-    }
-  ],
-  "photos": [],
-  "documents": []
+  ]
 }
