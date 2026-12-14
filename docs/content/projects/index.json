@@ -20,13 +20,13 @@
     },
     {
       "slug": "synidaemi-baejartorg",
-      "title": "Sýnidæmi: Bæjartorg",
+      "title": "Model verkefni4",
       "year": 2024,
       "location": "Staðsetning",
       "category": "Borgarrými",
       "status": "Í framkvæmd",
       "summary": "Sýnidæmi um borgarrými með yfirborðsefnum, setsvæðum og gróðri.",
-      "cover": "renders/forsida.svg",
+      "cover": "myndir/arnorsson-02.jpg",
       "featured": true,
       "software": [
         "AutoCAD",

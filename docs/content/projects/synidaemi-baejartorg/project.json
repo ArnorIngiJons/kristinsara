@@ -2,7 +2,60 @@
   "published": true,
   "featured": true,
   "order": 2,
-  "title": "Sýnidæmi: Bæjartorg",
+  "cover": "myndir/arnorsson-02.jpg",
+  "drawings": [
+    {
+      "file": "teikningar/yfirbordsuppdrattur.svg",
+      "caption": "Yfirborðsuppdráttur",
+      "type": "Yfirborðsuppdráttur",
+      "scale": "1:200"
+    }
+  ],
+  "renders": [],
+  "photos": [
+    {
+      "file": "myndir/arnorsson-13.jpg"
+    },
+    {
+      "file": "myndir/arnorsson-12.jpg"
+    },
+    {
+      "file": "myndir/arnorsson-11.jpg"
+    },
+    {
+      "file": "myndir/arnorsson-10.jpg"
+    },
+    {
+      "file": "myndir/arnorsson-09.jpg"
+    },
+    {
+      "file": "myndir/arnorsson-08.jpg"
+    },
+    {
+      "file": "myndir/arnorsson-07.jpg"
+    },
+    {
+      "file": "myndir/arnorsson-06.jpg"
+    },
+    {
+      "file": "myndir/arnorsson-05.jpg"
+    },
+    {
+      "file": "myndir/arnorsson-04.jpg"
+    },
+    {
+      "file": "myndir/arnorsson-03.jpg"
+    },
+    {
+      "file": "myndir/arnorsson-02.jpg"
+    },
+    {
+      "file": "myndir/arnorsson-01.jpg"
+    }
+  ],
+  "documents": [],
+  "title": "Model verkefni4",
+  "summary": "Sýnidæmi um borgarrými með yfirborðsefnum, setsvæðum og gróðri.",
   "year": 2024,
   "location": "Staðsetning",
   "category": "Borgarrými",
@@ -10,9 +63,8 @@
   "client": "Sveitarfélag",
   "area_m2": 3200,
   "context": "Samkeppnistillaga",
-  "summary": "Sýnidæmi um borgarrými með yfirborðsefnum, setsvæðum og gróðri.",
-  "description": "Lýsing á verkefninu, markmiðum og helstu lausnum.",
   "role": "Hönnun og framsetning",
+  "description": "Lýsing á verkefninu, markmiðum og helstu lausnum.",
   "responsibilities": [
     "Rýmisgreining",
     "Yfirborðsuppdráttur",
@@ -23,22 +75,5 @@
     "SketchUp",
     "Lumion",
     "Adobe Photoshop"
-  ],
-  "cover": "renders/forsida.svg",
-  "drawings": [
-    {
-      "file": "teikningar/yfirbordsuppdrattur.svg",
-      "type": "Yfirborðsuppdráttur",
-      "scale": "1:200",
-      "caption": "Yfirborðsuppdráttur"
-    }
-  ],
-  "renders": [
-    {
-      "file": "renders/thrivid-01.svg",
-      "caption": "Þrívíddarmynd"
-    }
-  ],
-  "photos": [],
-  "documents": []
+  ]
 }
