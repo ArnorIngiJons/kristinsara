@@ -35,19 +35,49 @@
   ],
   "certifications": [
     {
-      "year": "2024",
+      "year": 2024,
       "title": "Heiti námskeiðs eða réttinda",
       "issuer": "Útgefandi"
     }
   ],
   "skills": [
-    { "group": "Hönnun og teikning", "items": ["AutoCAD", "Rhino", "SketchUp", "QGIS"] },
-    { "group": "Framsetning", "items": ["Lumion", "Adobe Illustrator", "Adobe Photoshop", "Adobe InDesign"] },
-    { "group": "Fagþekking", "items": ["Deiliskipulag", "Gróðurval", "Blágrænar ofanvatnslausnir", "Algild hönnun"] }
+    {
+      "group": "Hönnun og teikning",
+      "items": [
+        "AutoCAD",
+        "Rhino",
+        "SketchUp",
+        "QGIS"
+      ]
+    },
+    {
+      "group": "Framsetning",
+      "items": [
+        "Lumion",
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Adobe InDesign"
+      ]
+    },
+    {
+      "group": "Fagþekking",
+      "items": [
+        "Deiliskipulag",
+        "Gróðurval",
+        "Blágrænar ofanvatnslausnir",
+        "Algild hönnun"
+      ]
+    }
   ],
   "languages": [
-    { "language": "Íslenska", "level": "Móðurmál" },
-    { "language": "Enska", "level": "Mjög góð" }
+    {
+      "language": "Íslenska",
+      "level": "Móðurmál"
+    },
+    {
+      "language": "Enska",
+      "level": "Mjög góð"
+    }
   ],
   "references": "Veittir sé þess óskað."
 }
