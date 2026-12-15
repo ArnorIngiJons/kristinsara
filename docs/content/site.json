@@ -1,7 +1,24 @@
 {
   "name": "Kristín Sara Magnúsdóttir",
   "logo": "KSM",
-  "hero": [],
+  "hero": [
+    {
+      "project": "synidaemi-baejartorg",
+      "image": "myndir/arnorsson-03.jpg"
+    },
+    {
+      "project": "synidaemi-baejartorg",
+      "image": "myndir/arnorsson-07.jpg"
+    },
+    {
+      "project": "synidaemi-baejartorg",
+      "image": "myndir/arnorsson-06.jpg"
+    },
+    {
+      "project": "synidaemi-baejartorg",
+      "image": "myndir/arnorsson-02.jpg"
+    }
+  ],
   "role": "Landslagsarkitekt FÍLA",
   "tagline": "Landslagsarkitektúr þar sem fólk, staður og náttúra mætast.",
   "intro": "Stutt kynning í einni til tveimur setningum: hver þú ert, hvað þú gerir og hvað einkennir vinnuna þína.",
