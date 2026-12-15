@@ -90,6 +90,20 @@ fieldset { border: 0; padding: 0; margin: 0; }
 .drop:hover, .drop.over { border-color: var(--text); color: var(--text); }
 .drop input { display: none; }
 
+/* Home slideshow picker */
+.hero-picker [data-chosen] { margin-bottom: 1.25rem; }
+.pick-title { margin: 1.25rem 0 .75rem; font-size: .95rem; }
+.pick-group + .pick-group { margin-top: 1rem; }
+.pick-project { font-weight: 600; font-size: .9rem; margin-bottom: .4rem; }
+.pick-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: .5rem; }
+.pick { position: relative; padding: 0; aspect-ratio: 4 / 3; border: 2px solid transparent; border-radius: 6px; overflow: hidden;
+  background: var(--bg); cursor: pointer; }
+.pick img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.pick:hover { border-color: var(--muted); }
+.pick.on { border-color: var(--accent); }
+.pick-num { position: absolute; top: .3rem; left: .3rem; min-width: 1.5rem; height: 1.5rem; border-radius: 99px; background: var(--accent);
+  color: #fff; font-size: .8rem; font-weight: 600; display: grid; place-items: center; }
+
 /* Project list */
 .project-list { display: grid; gap: .6rem; }
 .project-row { display: grid; grid-template-columns: auto 84px minmax(0, 1fr) auto; gap: .9rem; align-items: center;

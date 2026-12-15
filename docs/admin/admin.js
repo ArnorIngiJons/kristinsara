@@ -339,6 +339,7 @@ function renderJsonForm(kind) {
   const view = h(`<form class="card" novalidate><h1>${isSite ? 'Forsíða og tengiliðir' : 'Ferilskrá'}</h1></form>`);
   if (isSite) view.append(h(`<p class="notice">Nafn (<strong>${esc(original.name)}</strong>) og merki (<strong>${esc(original.logo)}</strong>) eru líka í haus síðunnar og er því ekki breytt hér.</p>`));
   const read = renderFields(view, fields, original);
+  const readHero = isSite ? renderHeroPicker(view, original.hero) : null;
   const bar = h('<div class="savebar"><span class="status"></span><button type="submit" class="btn primary">Vista</button></div>');
   view.append(bar);
   view.addEventListener('submit', async (e) => {
@@ -348,6 +349,7 @@ function renderJsonForm(kind) {
     const next = { ...original };
     for (const f of fields) delete next[f.key];
     Object.assign(next, values);
+    if (readHero) next.hero = readHero();
     const button = bar.querySelector('button');
     button.disabled = true;
     bar.querySelector('.status').textContent = 'Vista…';
@@ -361,6 +363,90 @@ function renderJsonForm(kind) {
     }
   });
   $('[data-view]').replaceChildren(view);
+}
+
+/* ---------- Home slideshow images ---------- */
+
+const HERO_MAX = 8;   // same limit as HERO_MAX_SLIDES in assets/js/pages/home.js
+const IMAGE_FILE = /\.(jpe?g|png|webp|gif|avif|svg)$/i;
+
+/** Images of a project that can be shown on the home page: cover, renders, photos. */
+function projectImages(p) {
+  const d = p.data || {};
+  const files = [d.cover, ...['renders', 'photos'].flatMap((k) => asList(d[k]).map((m) => (typeof m === 'string' ? m : m?.file)))];
+  return [...new Set(files.filter((f) => f && IMAGE_FILE.test(f)))];
+}
+
+/**
+ * Card for choosing the images of the full-screen slideshow at the top of the
+ * home page (site.json "hero": [{ project, image }], in order). Returns a
+ * reader for the chosen list.
+ */
+function renderHeroPicker(container, initial) {
+  const projects = sortedProjects().filter((p) => p.data?.published !== false);
+  const bySlug = new Map(state.projects.map((p) => [p.slug, p]));
+  let chosen = asList(initial).filter((x) => x?.project && x?.image).map((x) => ({ project: x.project, image: x.image }));
+  const key = (x) => `${x.project}/${x.image}`;
+
+  const card = h(`<section class="card hero-picker">
+    <div class="section-head"><h2>Myndir á forsíðu</h2><span class="hint" data-count></span></div>
+    <p class="hint">Veldu myndirnar sem birtast í stóru myndasýningunni efst á forsíðunni (mest ${HERO_MAX}), í þeirri röð sem þær eru hér.
+      Ef engin mynd er valin birtast forsíðumyndir verkefnanna sem eru merkt „Á forsíðu“.</p>
+    <div class="media" data-chosen></div>
+    <h3 class="pick-title">Smelltu á mynd til að bæta henni við eða taka hana út</h3>
+    <div data-pool></div>
+  </section>`);
+  container.append(card);
+
+  const changed = () => { dirty = true; draw(); };
+
+  const draw = () => {
+    card.querySelector('[data-count]').textContent = `${chosen.length} / ${HERO_MAX} valdar`;
+    const chosenEl = card.querySelector('[data-chosen]');
+    chosenEl.replaceChildren(...chosen.map((x, i) => {
+      const p = bySlug.get(x.project);
+      const ok = p && projectImages(p).includes(x.image);
+      const el = h(`<div class="media-item hero-item">
+        <div class="thumb">${ok ? `<img src="${esc(fileUrl(x.project, x.image))}" alt="" loading="lazy">` : ''}</div>
+        <div class="media-fields">
+          <div><strong>${i + 1}.</strong> ${esc(p?.data?.title || x.project)}</div>
+          <div class="media-meta"><span class="${ok ? '' : 'error'}">${ok ? esc(x.image) : 'Myndin finnst ekki lengur – fjarlægðu hana.'}</span>
+            <span><button type="button" class="icon-btn" data-up aria-label="Færa upp" ${i === 0 ? 'disabled' : ''}>↑</button>
+            <button type="button" class="icon-btn" data-down aria-label="Færa niður" ${i === chosen.length - 1 ? 'disabled' : ''}>↓</button>
+            <button type="button" class="icon-btn" data-del aria-label="Fjarlægja">✕</button></span></div>
+        </div></div>`);
+      el.querySelector('[data-up]').onclick = () => { [chosen[i - 1], chosen[i]] = [chosen[i], chosen[i - 1]]; changed(); };
+      el.querySelector('[data-down]').onclick = () => { [chosen[i + 1], chosen[i]] = [chosen[i], chosen[i + 1]]; changed(); };
+      el.querySelector('[data-del]').onclick = () => { chosen.splice(i, 1); changed(); };
+      return el;
+    }));
+    if (!chosen.length) chosenEl.append(h('<p class="empty">Engin mynd valin – forsíðumyndir verkefna á forsíðu eru notaðar.</p>'));
+
+    const picked = new Map(chosen.map((x, i) => [key(x), i + 1]));
+    const pool = card.querySelector('[data-pool]');
+    pool.replaceChildren(...projects.map((p) => {
+      const images = projectImages(p);
+      const group = h(`<div class="pick-group"><div class="pick-project">${esc(p.data?.title || p.slug)}</div><div class="pick-grid"></div></div>`);
+      const grid = group.querySelector('.pick-grid');
+      if (!images.length) grid.append(h('<p class="empty">Engar myndir.</p>'));
+      for (const image of images) {
+        const n = picked.get(`${p.slug}/${image}`);
+        const btn = h(`<button type="button" class="pick ${n ? 'on' : ''}" aria-pressed="${n ? 'true' : 'false'}" title="${esc(image)}">
+          <img src="${esc(fileUrl(p.slug, image))}" alt="${esc(image)}" loading="lazy">${n ? `<span class="pick-num">${n}</span>` : ''}</button>`);
+        btn.onclick = () => {
+          if (n) chosen = chosen.filter((x) => key(x) !== `${p.slug}/${image}`);
+          else if (chosen.length >= HERO_MAX) { toast(`Mest ${HERO_MAX} myndir á forsíðu. Fjarlægðu mynd fyrst.`, true); return; }
+          else chosen.push({ project: p.slug, image });
+          changed();
+        };
+        grid.append(btn);
+      }
+      return group;
+    }));
+  };
+  draw();
+
+  return () => chosen.map((x) => ({ ...x }));
 }
 
 /* ---------- Project list ---------- */

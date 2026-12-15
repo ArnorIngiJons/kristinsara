@@ -514,6 +514,35 @@ body:has(.home-hero:not([hidden])) { --header-fade: 0.2s; }
 .gallery--images .gallery-media img { object-fit: cover; }
 .gallery--images .gallery-media:hover img { transform: scale(1.02); }
 
+/* Renders and photos: one row that scrolls sideways, snapping to each image.
+   The next image peeks in at the edge so it is clear there is more. */
+.slider {
+  position: relative; display: flex; gap: var(--gap);
+  overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  scrollbar-width: thin; scrollbar-color: var(--line) transparent;
+  padding-bottom: 1rem;
+}
+.slider:focus-visible { outline: 1px solid var(--text); outline-offset: 4px; }
+.slider figure { flex: 0 0 min(86%, 48rem); scroll-snap-align: start; }
+.slider:has(> figure:only-child) figure { flex-basis: 100%; }
+.slider-nav { display: flex; align-items: center; gap: 0.25rem; }
+.slider-nav[hidden] { display: none; }
+.slider-count { margin-right: 0.5rem; font-variant-numeric: tabular-nums; }
+.slider-btn {
+  width: 2.5rem; height: 2.5rem;
+  display: inline-flex; align-items: center; justify-content: center;
+  font: inherit; font-size: 1.125rem; line-height: 1;
+  background: none; border: 1px solid var(--line); border-radius: var(--radius-pill);
+  color: var(--text); cursor: pointer; transition: border-color 0.2s, opacity 0.2s;
+}
+.slider-btn:hover:not(:disabled) { border-color: var(--text); }
+.slider-btn:disabled { opacity: 0.3; cursor: default; }
+@media (max-width: 759px) {
+  .slider { margin-right: calc(-1 * var(--gutter)); padding-right: var(--gutter); scroll-padding-inline: 0; }
+  .slider-btn { display: none; }
+}
+
 /* Drawings: shown whole on a soft paper tone (never cropped) */
 .gallery--drawings .gallery-media { padding: 4%; }
 .gallery--drawings .gallery-media img { object-fit: contain; mix-blend-mode: multiply; }

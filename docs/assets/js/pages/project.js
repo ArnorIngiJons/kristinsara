@@ -11,13 +11,13 @@ import {
 const mediaList = (value) =>
   asList(value).map((item) => (typeof item === 'string' ? { file: item } : item)).filter((item) => item?.file);
 
-function section(title, content, count) {
+function section(title, content, count, extra = '') {
   if (!content) return '';
   return `
     <section class="p-section wrap">
       <div class="section-head">
         <h2 class="label">${esc(title)}</h2>
-        ${count > 1 ? `<span class="label">${count}</span>` : ''}
+        ${extra || (count > 1 ? `<span class="label">${count}</span>` : '')}
       </div>
       ${content}
     </section>`;
@@ -87,8 +87,8 @@ function technical(p) {
 }
 
 /**
- * kind: 'drawings' (shown whole on a sheet-shaped tile, with type and scale)
- *       or 'renders' / 'photos' (cropped to fill).
+ * kind: 'drawings' (shown whole on a sheet-shaped tile, with type and scale, in a grid)
+ *       or 'renders' / 'photos' (cropped to fill, in a sideways-scrolling slider).
  */
 function gallery(slug, kind, title, value) {
   const items = mediaList(value);
@@ -111,8 +111,65 @@ function gallery(slug, kind, title, value) {
       </figure>`;
   }).join('');
 
-  const variant = isDrawing ? 'gallery--drawings' : 'gallery--images';
-  return section(title, `<div class="gallery ${variant}">${figures}</div>`, items.length);
+  if (isDrawing) return section(title, `<div class="gallery gallery--drawings">${figures}</div>`, items.length);
+
+  const nav = items.length > 1 ? `
+    <div class="slider-nav">
+      <span class="label slider-count" aria-hidden="true">1 / ${items.length}</span>
+      <button class="slider-btn" type="button" data-slide="-1" aria-label="Fyrri mynd">←</button>
+      <button class="slider-btn" type="button" data-slide="1" aria-label="Næsta mynd">→</button>
+    </div>` : '';
+  return section(title, `<div class="gallery gallery--images slider" tabindex="0" aria-label="${esc(title)}">${figures}</div>`, items.length, nav);
+}
+
+/**
+ * Sideways image sliders: native horizontal scrolling with snap points (swipe,
+ * trackpad, shift+wheel, arrow keys) plus ← → buttons and a "n / total" counter.
+ */
+function initSliders(root) {
+  root.querySelectorAll('.p-section').forEach((sectionEl) => {
+    const track = sectionEl.querySelector('.slider');
+    const nav = sectionEl.querySelector('.slider-nav');
+    if (!track || !nav) return;
+    const slides = [...track.children];
+    const [prev, next] = nav.querySelectorAll('.slider-btn');
+    const count = nav.querySelector('.slider-count');
+
+    // The track is position:relative, so offsetLeft is measured inside it.
+    const startOf = (i) => slides[i].offsetLeft - slides[0].offsetLeft;
+    const current = () => {
+      let best = 0;
+      slides.forEach((_, i) => {
+        if (Math.abs(startOf(i) - track.scrollLeft) < Math.abs(startOf(best) - track.scrollLeft)) best = i;
+      });
+      return best;
+    };
+    const update = () => {
+      const max = track.scrollWidth - track.clientWidth;
+      const atEnd = track.scrollLeft >= max - 2;
+      prev.disabled = track.scrollLeft <= 2;
+      next.disabled = atEnd;
+      count.textContent = `${atEnd ? slides.length : current() + 1} / ${slides.length}`;
+      nav.hidden = max <= 2;
+    };
+    const go = (step) => {
+      const i = Math.min(Math.max(current() + step, 0), slides.length - 1);
+      track.scrollTo({ left: startOf(i), behavior: 'smooth' });
+    };
+
+    nav.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-slide]');
+      if (btn) go(Number(btn.dataset.slide));
+    });
+    track.addEventListener('keydown', (e) => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      e.preventDefault();
+      go(e.key === 'ArrowRight' ? 1 : -1);
+    });
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update, { passive: true });
+    update();
+  });
 }
 
 function documents(slug, p) {
@@ -194,6 +251,7 @@ async function main() {
   ].join('');
 
   initLightbox();
+  initSliders(mainEl);
 }
 
 main().catch((err) => showError(document.querySelector('main'), err));
